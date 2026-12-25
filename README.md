@@ -160,7 +160,11 @@
 
 <!-- Live Multicolor Activity Graph -->
 <p align="center">
-  <img src="https://ghchart.rshah.org/8B5CF6/Atish75" alt="Atish's Contribution Chart" width="95%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Atish75/Atish75/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Atish75/Atish75/output/github-contribution-grid-snake.svg" />
+    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Atish75/Atish75/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
 </p>
 
 <!-- Bottom Animated Multicolor Wave Footer -->
