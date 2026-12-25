@@ -160,7 +160,7 @@
 
 <!-- Live Multicolor Activity Graph -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Atish75&bg_color=FAF5FF&color=E11D48&line=8B5CF6&point=F59E0B&area=true&hide_border=true" width="95%" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/8B5CF6/Atish75" alt="Atish's Contribution Chart" width="95%" />
 </p>
 
 <!-- Bottom Animated Multicolor Wave Footer -->
