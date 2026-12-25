@@ -1,28 +1,25 @@
 <!-- Top Animated Multicolor Banner (Smooth Shifting Gradient) -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,25:EC4899,50:F59E0B,75:10B981,100:E11D48&height=200&section=header&text=Atish&fontSize=64&fontAlignY=38&desc=Full-Stack%20%7C%20Backend%20%7C%20ML%20Engineer&descAlignY=62&descSize=18&animation=twinkling" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,25:EC4899,50:F59E0B,75:10B981,100:E11D48&height=200&section=header&text=Atish_Tiwari&fontSize=64&fontAlignY=38&desc=Full-Stack%20%7C%20Backend%20%7C%20ML%20Engineer&descAlignY=62&descSize=18&animation=twinkling" alt="Header Banner" />
 </p>
 
 <!-- Animated Typing Intro (Multicolor, Non-Blue) -->
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2600&pause=900&color=E11D48&center=true&vCenter=true&width=640&lines=Building+production-ready+backend+systems;RAG+pipelines+%26+explainable+ML+APIs;Learning+C%2B%2B%2C+DSA+%26+system+design+from+first+principles" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=2600&pause=900&color=E11D48&center=true&vCenter=true&width=840&lines=Building+production-ready+backend+systems;RAG+pipelines+%26+explainable+ML+APIs;Learning+C%2B%2B%2C+DSA+%26+system+design+from+first+principles" alt="Typing SVG" />
   </a>
 </p>
 
 <!-- Social, Quick Links & Live Profile Counter -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Atish75&style=for-the-badge&color=8B5CF6&label=PROFILE+VIEWS" alt="Profile Views" />
-  <a href="https://github.com/Atish75?tab=followers">
-    <img src="https://img.shields.io/github/followers/Atish75?style=for-the-badge&logo=github&color=181717" alt="Followers" />
-  </a>
-  <a href="YOUR_LINKEDIN_URL">
+  
+  <a href="https://www.linkedin.com/in/atish-tiwari/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-EC4899?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:empiretheguy75@gmail.com">
     <img src="https://img.shields.io/badge/Email-Reach%20Out-F59E0B?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="YOUR_PORTFOLIO_URL">
+  <a href="https://atish-portfolio.onrender.com/">
     <img src="https://img.shields.io/badge/Portfolio-Live-10B981?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
@@ -102,7 +99,7 @@
       <details>
         <summary><b>⚡ Tech & Links</b></summary>
         <p><code>FastAPI</code> <code>ChromaDB</code> <code>RAG</code> <code>Render</code></p>
-        <a href="https://github.com/Atish75">🔗 View Repo</a> &nbsp;|&nbsp; <a href="https://agensi.io">🌐 Listed on agensi.io</a>
+        <a href="https://github.com/Atish75/RAG_Based_ChatBot">🔗 View Repo</a> &nbsp;|&nbsp; <a href="https://agensi.io">🌐 Listed on agensi.io</a>
       </details>
     </td>
     <td width="50%" valign="top">
@@ -111,7 +108,7 @@
       <details>
         <summary><b>⚡ Tech & Links</b></summary>
         <p><code>Django</code> <code>SHAP</code> <code>Scikit-learn</code> <code>Render</code></p>
-        <a href="https://github.com/Atish75/RAG_Based_ChatBot">🔗 View Repo</a>
+        <a href="https://github.com/Atish75/AI-Loan-Approval-Analyzer">🔗 View Repo</a>
       </details>
     </td>
   </tr>
@@ -122,7 +119,7 @@
       <details>
         <summary><b>⚡ Tech & Links</b></summary>
         <p><code>DRF</code> <code>React.js</code> <code>MySQL</code> <code>Cloudinary</code></p>
-        <a href="https://github.com/Atish75/rent-ride-backend">🔗 View Repo</a>
+        <a href="https://github.com/Atish75/Rent-Ride-Backend">🔗 View Repo</a>
       </details>
     </td>
     <td width="50%" valign="top">
@@ -131,7 +128,7 @@
       <details>
         <summary><b>⚡ Tech & Links</b></summary>
         <p><code>Django</code> <code>HTML/CSS</code> <code>JavaScript</code></p>
-        <a href="https://github.com/Atish75">🔗 View Repo</a>
+        <a href="https://github.com/Atish75/Portfolio">🔗 View Repo</a>
       </details>
     </td>
   </tr>
