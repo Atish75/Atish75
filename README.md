@@ -155,7 +155,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Atish75&hide_border=true&background=FFFBEB&ring=8B5CF6&fire=F59E0B&currStreakLabel=E11D48" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Atish75&hide_border=true&background=FFFBEB&ring=8B5CF6&fire=F59E0B&currStreakLabel=E11D48&sideLabels=E11D48&currStreakNum=1F2937&sideNums=1F2937&dates=6B7280" alt="Atish's Live GitHub Streak" />
 </p>
 
 <!-- Live Multicolor Activity Graph -->
