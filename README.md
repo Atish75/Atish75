@@ -89,63 +89,40 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:10B981,33:8B5CF6,66:EC4899,100:F59E0B&height=5" width="100%" />
 </p>
 
-### 🚀 Featured Projects
+### 🚀 Projects
 
-<table>
+<table width="100%">
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🎙️ RAG Voice Chatbot</h3>
-      <p>Hybrid-search Retrieval-Augmented Generation (RAG) chatbot with speech-to-text microphone input, automated text-to-speech responses, and mobile-responsive UI.</p>
-      <details>
-        <summary><b>⚡ Tech & Links</b></summary>
-        <p><code>FastAPI</code> <code>ChromaDB</code> <code>RAG</code> <code>Render</code></p>
-        <a href="https://github.com/Atish75/RAG_Based_ChatBot">🔗 View Repo</a> &nbsp;|&nbsp; <a href="https://agensi.io">🌐 Listed on agensi.io</a>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">💳 AI Loan Approval Analyzer</h3>
-      <p>Explainable ML microservice that predicts loan approvals and generates transparent, feature-level reasoning using SHAP values. Built in a 3-member team.</p>
-      <details>
-        <summary><b>⚡ Tech & Links</b></summary>
-        <p><code>Django</code> <code>SHAP</code> <code>Scikit-learn</code> <code>Render</code></p>
-        <a href="https://github.com/Atish75/AI-Loan-Approval-Analyzer">🔗 View Repo</a>
-      </details>
-    </td>
+    <th align="left">Project Name</th>
+    <th align="right">Repository</th>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3 align="left">🚗 Rent Ride</h3>
-      <p>Full-stack vehicle rental platform with transactional booking locks to prevent double-booking race conditions, JWT-scoped endpoints (IDOR-safe), and cloud media.</p>
-      <details>
-        <summary><b>⚡ Tech & Links</b></summary>
-        <p><code>DRF</code> <code>React.js</code> <code>MySQL</code> <code>Cloudinary</code></p>
-        <a href="https://github.com/Atish75/Rent-Ride-Backend">🔗 View Repo</a>
-      </details>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="left">🌐 Developer Portfolio</h3>
-      <p>Personal portfolio website showcasing full-stack and ML projects, complete with an integrated email contact system.</p>
-      <details>
-        <summary><b>⚡ Tech & Links</b></summary>
-        <p><code>Django</code> <code>HTML/CSS</code> <code>JavaScript</code></p>
-        <a href="https://github.com/Atish75/Portfolio">🔗 View Repo</a>
-      </details>
-    </td>
+    <td align="left">🎙️ <b>RAG Voice Chatbot</b></td>
+    <td align="right"><a href="https://github.com/Atish75">🔗 View Repo</a> &nbsp;|&nbsp; <a href="https://agensi.io">🌐 Live</a></td>
+  </tr>
+  <tr>
+    <td align="left">💳 <b>AI Loan Approval Analyzer</b></td>
+    <td align="right"><a href="https://github.com/Atish75/AI-Loan-Approval-Analyzer">🔗 View Repo</a>&nbsp;|&nbsp; <a href="https://agensi.io">🌐 Live</a></td>
+  </tr>
+  </tr>
+  <tr>
+    <td align="left">🚗 <b>Rent Ride</b></td>
+    <td align="right"><a href="https://github.com/Atish75">🔗 View Repo</a>&nbsp;|&nbsp; <a href="https://agensi.io">🌐 Live</a></td>
+  </tr>
+  <tr>
+    <td align="left">🌐 <b>Developer Portfolio</b></td>
+    <td align="right"><a href="https://github.com/Atish75">🔗 View Repo</a>&nbsp;|&nbsp; <a href="https://agensi.io">🌐 Live</a></td>
+  </tr>
+  </tr>
+  <tr>
+    <td align="left">🔐 <b>Python OTP Generator</b></td>
+    <td align="right"><a href="https://github.com/Atish75">🔗 View Repo</a></td>
+  </tr>
+  <tr>
+    <td align="left">💬 <b>C-Based Chatbot</b></td>
+    <td align="right"><a href="https://github.com/Atish75">🔗 View Repo</a></td>
   </tr>
 </table>
-
-<details>
-  <summary><b>📂 Other & Foundational Projects</b> (click to expand)</summary>
-  <br />
-  <ul>
-    <li><b>🔐 Python OTP Generator</b> — Lightweight command-line one-time password generator built in Python.</li>
-    <li><b>💬 C-Based Chatbot</b> — Rule-based console chatbot written from scratch in C to explore string handling and core control flow.</li>
-  </ul>
-</details>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,33:E11D48,66:8B5CF6,100:10B981&height=5" width="100%" />
-</p>
 
 ### 📊 GitHub Analytics
 
