@@ -91,7 +91,7 @@
 
 ### 🚀 Projects
 
-<table width="100%">
+<table width="100%" & align="center">
   <tr>
     <th align="left">Project Name</th>
     <th align="right">Repository</th>
