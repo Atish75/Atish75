@@ -127,7 +127,7 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Atish75&show_icons=true&hide_border=true&title_color=E11D48&icon_color=F59E0B&text_color=24292F&bg_color=45,FDF2F8,F5F3FF,ECFDF5" alt="Atish's GitHub Stats" />
+  
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Atish75&layout=compact&hide_border=true&title_color=8B5CF6&text_color=24292F&bg_color=45,F5F3FF,FFFBEB,FDF2F8" alt="Top Languages" />
 </p>
 
