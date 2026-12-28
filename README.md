@@ -33,7 +33,6 @@
 - 🎓 3rd-year **B.Tech CSE** student at **Sister Nivedita University**, Kolkata.
 - ⚙️ Focused on **backend engineering**, **full-stack web apps**, **RAG pipelines**, and **machine learning microservices**.
 - 🧠 Believe in learning from **first principles** — building systems from scratch before relying on abstractions.
-- 🌱 Currently sharpening **C++**, **DSA (Python)**, and **scalable system architecture**.
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:E11D48,33:F59E0B,66:10B981,100:8B5CF6&height=5" width="100%" />
@@ -49,7 +48,6 @@
       <img src="https://img.shields.io/badge/C++-8B5CF6?style=flat-square&logo=cplusplus&logoColor=white" />
       <img src="https://img.shields.io/badge/C-10B981?style=flat-square&logo=c&logoColor=white" />
       <img src="https://img.shields.io/badge/JavaScript-EAB308?style=flat-square&logo=javascript&logoColor=black" />
-      <img src="https://img.shields.io/badge/SQL-EC4899?style=flat-square&logo=postgresql&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -57,7 +55,6 @@
     <td>
       <img src="https://img.shields.io/badge/Django-10B981?style=flat-square&logo=django&logoColor=white" />
       <img src="https://img.shields.io/badge/DRF-E11D48?style=flat-square&logo=django&logoColor=white" />
-      <img src="https://img.shields.io/badge/FastAPI-14B8A6?style=flat-square&logo=fastapi&logoColor=white" />
       <img src="https://img.shields.io/badge/React-A855F7?style=flat-square&logo=react&logoColor=white" />
       <img src="https://img.shields.io/badge/HTML5-F97316?style=flat-square&logo=html5&logoColor=white" />
     </td>
@@ -68,8 +65,6 @@
       <img src="https://img.shields.io/badge/scikit--learn-F59E0B?style=flat-square&logo=scikit-learn&logoColor=white" />
       <img src="https://img.shields.io/badge/Pandas-6366F1?style=flat-square&logo=pandas&logoColor=white" />
       <img src="https://img.shields.io/badge/NumPy-14B8A6?style=flat-square&logo=numpy&logoColor=white" />
-      <img src="https://img.shields.io/badge/SHAP-EC4899?style=flat-square" />
-      <img src="https://img.shields.io/badge/ChromaDB-F97316?style=flat-square" />
     </td>
   </tr>
   <tr>
@@ -79,7 +74,6 @@
       <img src="https://img.shields.io/badge/MySQL-0D9488?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/MongoDB-10B981?style=flat-square&logo=mongodb&logoColor=white" />
       <img src="https://img.shields.io/badge/Redis-E11D48?style=flat-square&logo=redis&logoColor=white" />
-      <img src="https://img.shields.io/badge/Render-14B8A6?style=flat-square&logo=render&logoColor=white" />
       <img src="https://img.shields.io/badge/Cloudinary-F59E0B?style=flat-square&logo=cloudinary&logoColor=white" />
     </td>
   </tr>
